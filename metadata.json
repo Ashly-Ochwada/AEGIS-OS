@@ -1,0 +1,6 @@
+{
+  "name": "AI Operating Assistant",
+  "description": "Desktop operating companion for browsing files, running workflows, generating dashboards, writing contextual reports, and controlling connected apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
